@@ -1300,7 +1300,7 @@
     <string name="item_sunweave_cape_desc">Tejida con la luz del pleno verano en el Mercado Nocturno. Solo se vende durante el Solsticio del Chapitel.</string>
     <string name="item_frostbound_ring_desc">Un anillo de hielo que nunca se derrite. Da firmeza al brazo del arco en las noches más frías.</string>
     <string name="item_glacial_longbow_desc">Tallado en hielo glaciar que nunca se derrite. Otorgado a los defensores más incansables de la Caída de Escarcha.</string>
-    <string name="item_frostweave_cape_desc">Hilada con nieve arrastrada por el viento y luz de estrellas en el Mercado Nocturno. Solo se vende durante la Caída de Escarcha.</string>
+    <string name="item_frostweave_cape_desc">Hilada con ventisca y luz de estrellas en el Mercado Nocturno. Solo se vende durante la Caída de Escarcha.</string>
     <string name="item_seedheart_ring_desc">Una semilla viva sellada en plata. Zumba con la paciencia de las cosas que crecen.</string>
     <string name="item_bloomwood_staff_desc">Una rama florida de la Arboleda Salvaje que nunca se marchita. De su punta brotan los hechizos.</string>
     <string name="item_petalweave_cape_desc">Cosida con mil pétalos de primavera en el Mercado Nocturno. Solo se vende durante la Marea Florida.</string>
@@ -1309,22 +1309,22 @@
     <string name="item_keepsake_obsidian_key_name">Llave de Obsidiana</string>
     <string name="item_keepsake_obsidian_key_desc">Una llave ornamentada de piedra negra del cofre del líder de los bandidos, con una ranura vacía con forma de gema.</string>
     <string name="item_keepsake_mountain_heart_name">Esencia de la Montaña</string>
-    <string name="item_keepsake_mountain_heart_desc">Una gema de fuego elemental parecida a un rubí, imposiblemente pesada, sacada del corazón del volcán.</string>
+    <string name="item_keepsake_mountain_heart_desc">Una gema de fuego elemental parecida a un rubí, imposiblemente pesada, extraída del corazón del volcán.</string>
     <string name="item_keepsake_dragon_molt_name">Muda del Dragón</string>
     <string name="item_keepsake_dragon_molt_desc">Escamas desprendidas del rey dragón negro, todavía cargadas de magia primigenia.</string>
     <string name="item_keepsake_eye_of_chaos_name">Ojo del Caos</string>
     <string name="item_keepsake_eye_of_chaos_desc">Una gema áspera, parecida a una perla, del Reino del Caos. Encaja en la ranura vacía de la Llave de Obsidiana.</string>
     <!-- Ranged and magic armour (2.1.0) -->
     <string name="item_troll_hide_name">Piel de troll</string>
-    <string name="item_troll_hide_desc">Piel gruesa y verrugosa de un troll. Se utiliza en la elaboración de armadura a distancia.</string>
+    <string name="item_troll_hide_desc">Piel gruesa y verrugosa de un troll. Se usa para fabricar armadura a distancia.</string>
     <string name="item_hellhound_hide_name">Piel de sabueso infernal</string>
-    <string name="item_hellhound_hide_desc">Piel chamuscada de un sabueso infernal. Se utiliza en la elaboración de armadura a distancia.</string>
+    <string name="item_hellhound_hide_desc">Piel chamuscada de un sabueso infernal. Se usa para fabricar armadura a distancia.</string>
     <string name="item_dragon_hide_name">Piel de dragón</string>
-    <string name="item_dragon_hide_desc">Piel resistente de un dragón. Se utiliza en la elaboración de armadura a distancia.</string>
+    <string name="item_dragon_hide_desc">Piel resistente de un dragón. Se usa para fabricar armadura a distancia.</string>
     <string name="item_serpent_hide_name">Piel de serpiente</string>
-    <string name="item_serpent_hide_desc">Piel flexible y azul tormenta de una serpiente celeste. Se utiliza en la elaboración de armadura a distancia.</string>
+    <string name="item_serpent_hide_desc">Piel flexible y azul tormenta de una serpiente celeste. Se usa para fabricar armadura a distancia.</string>
     <string name="item_wyvern_hide_name">Piel de guiverno</string>
-    <string name="item_wyvern_hide_desc">Piel endurecida por el hielo de un guiverno de escarcha. Se utiliza en la elaboración de armadura a distancia.</string>
+    <string name="item_wyvern_hide_desc">Piel endurecida por el hielo de un guiverno de escarcha. Se usa para fabricar armadura a distancia.</string>
     <string name="item_shadow_silk_name">Seda de sombra</string>
     <string name="item_shadow_silk_desc">Seda hilada de sombra viva. Se teje para hacer túnicas mágicas.</string>
     <string name="item_cloth_name">Tela</string>
@@ -1403,13 +1403,13 @@
     <string name="item_apprentice_robe_bottom_desc">Una pieza de túnica de aprendiz tejida con tela y runas de tierra.</string>
     <string name="item_apprentice_boots_name">Botas de aprendiz</string>
     <string name="item_apprentice_boots_desc">Una pieza de túnica de aprendiz tejida con tela y runas de tierra.</string>
-    <string name="item_silk_hat_name">Sombrero de Seda</string>
+    <string name="item_silk_hat_name">Sombrero de seda</string>
     <string name="item_silk_hat_desc">Una pieza de túnica de seda tejida con tela de seda y runas de fuego.</string>
-    <string name="item_silk_robe_top_name">Túnica de Seda</string>
+    <string name="item_silk_robe_top_name">Túnica de seda</string>
     <string name="item_silk_robe_top_desc">Una pieza de túnica de seda tejida con tela de seda y runas de fuego.</string>
-    <string name="item_silk_robe_bottom_name">Falda de Seda</string>
+    <string name="item_silk_robe_bottom_name">Falda de seda</string>
     <string name="item_silk_robe_bottom_desc">Una pieza de túnica de seda tejida con tela de seda y runas de fuego.</string>
-    <string name="item_silk_boots_name">Botas de Seda</string>
+    <string name="item_silk_boots_name">Botas de seda</string>
     <string name="item_silk_boots_desc">Una pieza de túnica de seda tejida con tela de seda y runas de fuego.</string>
     <string name="item_mystic_hat_name">Sombrero Místico</string>
     <string name="item_mystic_hat_desc">Una pieza de túnica mística tejida con tela de seda y runas psíquicas.</string>
@@ -1445,13 +1445,13 @@
     <string name="item_celestial_boots_desc">Una pieza de túnica celestial tejida con seda de sombra y runas de sangre.</string>
     <!-- Pet treats (2.1.0) -->
     <string name="item_carrot_treat_name">Golosina de zanahoria</string>
-    <string name="item_carrot_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 15% de su HP y dejarla en estado Bien Alimentado (+3% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_carrot_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 15% de HP y dejarla en estado Bien Alimentado (+3% de ataque y defensa) para su próximo combate.</string>
     <string name="item_pumpkin_treat_name">Golosina de calabaza</string>
-    <string name="item_pumpkin_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 25% de su HP y dejarla en estado Bien Alimentado (+5% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_pumpkin_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 25% de HP y dejarla en estado Bien Alimentado (+5% de ataque y defensa) para su próximo combate.</string>
     <string name="item_strawberry_treat_name">Golosina de fresa</string>
-    <string name="item_strawberry_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 35% de su HP y dejarla en estado Bien Alimentado (+7% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_strawberry_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 35% de HP y dejarla en estado Bien Alimentado (+7% de ataque y defensa) para su próximo combate.</string>
     <string name="item_dragon_fruit_treat_name">Golosina de fruta del dragón</string>
-    <string name="item_dragon_fruit_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 45% de su HP y dejarla en estado Bien Alimentado (+10% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_dragon_fruit_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 45% de HP y dejarla en estado Bien Alimentado (+10% de ataque y defensa) para su próximo combate.</string>
     <string name="item_starfruit_treat_name">Golosina de carambola</string>
-    <string name="item_starfruit_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 60% de su HP y dejarla en estado Bien Alimentado (+15% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_starfruit_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 60% de HP y dejarla en estado Bien Alimentado (+15% de ataque y defensa) para su próximo combate.</string>
 </resources>
