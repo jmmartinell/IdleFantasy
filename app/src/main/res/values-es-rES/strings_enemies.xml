@@ -192,19 +192,19 @@
     <string name="boss_last_elder_desc">El último de los Elder, sellado en el fondo de las Profundidades Abisales. Solo un equipo Elder completo puede sobrevivir al combate.</string>
 
     <!-- Frostfall and Bloomtide -->
-    <string name="enemy_frost_sprite_name">Sílfide de Escarcha</string>
+    <string name="enemy_frost_sprite_name">Frost Sprite</string>
     <string name="enemy_snow_wolf_name">Lobo de Nieve</string>
     <string name="enemy_ice_troll_name">Troll de Hielo</string>
     <string name="enemy_rime_revenant_name">Espectro de Escarcha</string>
     <string name="enemy_glacier_yeti_name">Yeti Glacial</string>
-    <string name="enemy_rime_giant_name">Gigante de Escarcha</string>
+    <string name="enemy_rime_giant_name">Gigante de la Helada</string>
     <string name="enemy_frostbound_jarl_name">Jarl de Escarcha</string>
-    <string name="enemy_pollen_sprite_name">Sílfide de Polen</string>
+    <string name="enemy_pollen_sprite_name">Pollen Sprite</string>
     <string name="enemy_bramble_boar_name">Jabalí de Zarzas</string>
     <string name="enemy_briar_beast_name">Bestia de Espinos</string>
-    <string name="enemy_verdant_drake_name">Draco Verdeante</string>
+    <string name="enemy_verdant_drake_name">Verdant Drake</string>
     <string name="enemy_thorn_stalker_name">Acechador de Espinas</string>
-    <string name="enemy_blossom_treant_name">Treante en Flor</string>
+    <string name="enemy_blossom_treant_name">Treant en Flor</string>
     <string name="enemy_bramble_titan_name">Titán de Zarzas</string>
     <string name="dungeon_rimewaste_name">El Yermo de Escarcha</string>
     <string name="dungeon_rimewaste_desc">Un campo nevado azotado por el viento donde las criaturas de la Caída de Escarcha descienden de las cumbres. Parte del evento Caída de Escarcha.</string>
@@ -213,8 +213,8 @@
     <string name="dungeon_thornmeadow_name">La Pradera de Espinas</string>
     <string name="dungeon_thornmeadow_desc">Una pradera desbordada por el deshielo primaveral, cuyas flores esconden espinas y colmillos. Parte del evento Marea Florida.</string>
     <string name="dungeon_wildgrove_name">La Arboleda Salvaje</string>
-    <string name="dungeon_wildgrove_desc">Una arboleda ancestral más allá de la Pradera de Espinas donde echa raíces la corte de la Reina de Espinas. Parte del evento Marea Florida.</string>
-    <string name="boss_the_rime_wyrm_name">El Guiverno de Escarcha</string>
+    <string name="dungeon_wildgrove_desc">Una arboleda ancestral más allá de la Pradera de Espinas donde echa raíces la corte de la Reina de Espinas, coronada de espinos. Parte del evento Marea Florida.</string>
+    <string name="boss_the_rime_wyrm_name">El Guiverno de la Helada</string>
     <string name="boss_the_rime_wyrm_desc">Un guiverno ancestral de hielo vivo que despierta en cada Caída de Escarcha y sepulta las Hondonadas Glaciares en un invierno sin fin.</string>
     <string name="boss_the_thorn_queen_name">La Reina de Espinas</string>
     <string name="boss_the_thorn_queen_desc">La soberana coronada de zarzas de la Arboleda Salvaje, cuyas rosas florecen cada primavera con espinas tan largas como espadas.</string>
