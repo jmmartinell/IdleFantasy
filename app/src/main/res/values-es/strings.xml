@@ -422,7 +422,7 @@
     <string name="settings_font_small">Pequeño</string>
     <string name="settings_font_normal">Normal</string>
     <string name="settings_font_large">Grande</string>
-    <string name="settings_font_very_large">Muy Grande</string>
+    <string name="settings_font_very_large">Very Large</string>
     <string name="settings_font_huge">Enorme</string>
     <string name="settings_import_theme">Importar temas</string>
     <string name="settings_import_theme_desc">Importa temas personalizados desde un archivo.</string>
@@ -941,9 +941,9 @@
     <string name="achievement_pet_all_desc">Consigue todas las mascotas</string>
 
     <!-- ===== Quest display names (override toTitleCase fallback) ===== -->
-    <string name="quest_kbd_slayer_1_name">Cazador del Rey Dragón Negro I</string>
-    <string name="quest_kbd_slayer_2_name">Cazador del Rey Dragón Negro II</string>
-    <string name="quest_kbd_slayer_3_name">Cazador del Rey Dragón Negro III</string>
+    <string name="quest_kbd_slayer_1_name">King Black Dragon Slayer I</string>
+    <string name="quest_kbd_slayer_2_name">King Black Dragon Slayer II</string>
+    <string name="quest_kbd_slayer_3_name">King Black Dragon Slayer III</string>
     <string name="inn_daily_resets">Se actualiza a diario a las %1$s</string>
     <string name="inn_food_heal">+%1$d HP</string>
     <string name="inn_food_purchased">Comida comprada.</string>
@@ -1892,7 +1892,7 @@
     <string name="pet_arena_feed">Alimentar</string>
     <string name="pet_arena_feed_title">Alimentar a %1$s</string>
     <string name="pet_arena_feed_none">No tienes golosinas para mascotas. Cocínalas a partir de cultivos con Cocina.</string>
-    <string name="pet_arena_treat_line">%1$s (%2$d en propiedad): cura %3$d%%, Bien alimentado +%4$d%%</string>
+    <string name="pet_arena_treat_line">%1$s (%2$d en propiedad): cura %3$d%%, Bien Alimentado +%4$d%%</string>
     <string name="pet_arena_feed_one">Alimentar 1</string>
     <string name="pet_arena_fed">Alimentaste a %3$s con %1$d %2$s</string>
     <string name="pet_arena_type_melee">Cuerpo a Cuerpo</string>
