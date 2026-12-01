@@ -237,8 +237,14 @@
     <string name="format_version">Versión %1$s</string>
 
     <!-- ===== Plurals ===== -->
-    <plurals name="plural_level_ups">%1$d subida de nivel | %1$d subidas de nivel</plurals>
-    <plurals name="plural_items">%1$d objeto | %1$d objetos</plurals>
+    <plurals name="plural_level_ups">
+        <item quantity="one">%1$d subida de nivel</item>
+        <item quantity="other">%1$d subidas de nivel</item>
+    </plurals>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d objeto</item>
+        <item quantity="other">%1$d objetos</item>
+    </plurals>
     <plurals name="plural_minutes">
         <item quantity="one">%1$d minuto</item>
         <item quantity="other">%1$d minutos</item>
@@ -847,7 +853,33 @@
     <string name="qty_max">Máx.</string>
 
     <!-- ===== Inn / Worker ===== -->
-    <string-array name="worker_names">Aldric | Brenna | Calder | Dwyn | Elara | Finn | Gwenna | Hadwin | Isla | Jorvik | Kira | Leofwin | Maren | Nessa | Oswin | Petra | Quill | Rowena | Sven | Tilda | Urick | Veda | Wren | Xander | Yara</string-array>
+    <string-array name="worker_names">
+        <item>Aldric</item>
+        <item>Brenna</item>
+        <item>Calder</item>
+        <item>Dwyn</item>
+        <item>Elara</item>
+        <item>Finn</item>
+        <item>Gwenna</item>
+        <item>Hadwin</item>
+        <item>Isla</item>
+        <item>Jorvik</item>
+        <item>Kira</item>
+        <item>Leofwin</item>
+        <item>Maren</item>
+        <item>Nessa</item>
+        <item>Oswin</item>
+        <item>Petra</item>
+        <item>Quill</item>
+        <item>Rowena</item>
+        <item>Sven</item>
+        <item>Tilda</item>
+        <item>Urick</item>
+        <item>Veda</item>
+        <item>Wren</item>
+        <item>Xander</item>
+        <item>Yara</item>
+    </string-array>
     <string name="inn_title">Posada</string>
     <string name="inn_desc">Contrata un trabajador para que entrene habilidades por ti, o compra comida del menú diario. Los trabajadores no cuentan para tus misiones.</string>
     <string name="inn_worker_already_hired">Ya hay un trabajador contratado.</string>
