@@ -65,8 +65,8 @@
     <string name="label_bestiary">Bestiario</string>
     <string name="label_enemies">Enemigos</string>
     <string name="label_bosses">Jefes</string>
-    <string name="label_mainland">Mainland</string> <!-- untranslated -->
-    <string name="label_elder">Elder</string> <!-- untranslated -->
+    <string name="label_mainland">Continente</string>
+    <string name="label_elder">Elder</string>
     <string name="label_by_location">Por Lugar</string>
     <string name="bestiary_not_encountered">Aún no encontrado</string>
     <string name="bestiary_filter_all">Todos</string>
@@ -118,7 +118,7 @@
     <string name="duration_complete">Completo</string>
     <string name="label_session_results">Resultados de la Sesión</string>
     <string name="label_xp_gained">XP obtenida</string>
-    <string name="label_time_elapsed">Time elapsed</string> <!-- untranslated -->
+    <string name="label_time_elapsed">Tiempo transcurrido</string>
     <string name="label_items_collected">Artículos recogidos</string>
     <string name="label_level_ups">Subidas de Nivel</string>
     <string name="label_requirements">Requisitos</string>
@@ -237,14 +237,8 @@
     <string name="format_version">Versión %1$s</string>
 
     <!-- ===== Plurals ===== -->
-    <plurals name="plural_level_ups">
-        <item quantity="one">%1$d level up</item>
-        <item quantity="other">%1$d level ups</item>
-    </plurals> <!-- untranslated -->
-    <plurals name="plural_items">
-        <item quantity="one">%1$d objeto</item>
-        <item quantity="other">%1$d objetos</item>
-    </plurals>
+    <plurals name="plural_level_ups">%1$d subida de nivel | %1$d subidas de nivel</plurals>
+    <plurals name="plural_items">%1$d objeto | %1$d objetos</plurals>
     <plurals name="plural_minutes">
         <item quantity="one">%1$d minuto</item>
         <item quantity="other">%1$d minutos</item>
@@ -316,16 +310,16 @@
     <string name="settings_profile_layout_tabs">Pestañas</string>
     <string name="settings_quest_dots">Puntos de misión en las habilidades</string>
     <string name="settings_quest_dots_desc">Muestra un punto dorado en las habilidades que tienen una misión abierta.</string>
-    <string name="settings_monument_touch_indicator">Monument touch indicator</string> <!-- untranslated -->
-    <string name="settings_monument_touch_indicator_desc">Show a dot on the Grand Monument on Home when the daily touch is available</string> <!-- untranslated -->
+    <string name="settings_monument_touch_indicator">Indicador de toque del Monumento</string>
+    <string name="settings_monument_touch_indicator_desc">Muestra un punto en el Gran Monumento de la pantalla de inicio cuando el toque diario esté disponible</string>
     <string name="settings_prestige_notifications">Insignias de prestigio</string>
     <string name="settings_prestige_notifications_desc">Muestra una insignia en la navegación cuando una habilidad esté lista para el prestigio.</string>
     <string name="label_switch_character">Cambiar de Personaje</string>
     <string name="settings_daily_reset_time">Hora de reinicio diario</string>
     <string name="settings_daily_reset_time_desc">Hora local en la que se renuevan las misiones diarias, las diarias del gremio y las semanales. Cambiarla nunca otorga un reinicio adicional.</string>
-    <string name="recent_activity_altar">%1$s ×%2$d at the altar</string> <!-- untranslated -->
-    <string name="settings_swipe_tabs">Swipe between tabs</string> <!-- untranslated -->
-    <string name="settings_swipe_tabs_desc">Swipe left or right to change tabs. Turn this off if tabs change by accident, for example with a TV remote.</string> <!-- untranslated -->
+    <string name="recent_activity_altar">%1$s ×%2$d en el altar</string>
+    <string name="settings_swipe_tabs">Deslizar entre pestañas</string>
+    <string name="settings_swipe_tabs_desc">Desliza a izquierda o derecha para cambiar de pestaña. Desactiva esta opción si las pestañas cambian por accidente, por ejemplo con un control remoto.</string>
     <string name="settings_compact_numbers">Números abreviados</string>
     <string name="settings_compact_numbers_desc">Abrevia las cantidades grandes de objetos (p. ej. 2,46 M en lugar de 2.461.940).</string>
     <string name="settings_home_screen">Pantalla de Inicio</string>
@@ -367,12 +361,12 @@
     <string name="weekly_bonus_title">¡Bonus Semanal!</string>
     <string name="weekly_bonus_claim">Reclamar Bonus Semanal</string>
     <string name="label_daily_info_pity">Cada misión diaria recompensa monedas. Cada misión además tiene 1 posibilidad entre %1$d de soltar una pieza de equipo Enano que aún no tengas. Cada reclamo sin botín mejora las probabilidades; un botín las reinicia a 1 entre 100.</string>
-    <string name="label_daily_info_pity_divine">Each daily quest rewards coins. Every quest also has a 1 in %1$d chance to drop a piece of Divine gear you don\'t own yet. Each claim without a drop improves the odds; a drop resets them to 1 in 100.</string> <!-- untranslated -->
+    <string name="label_daily_info_pity_divine">Cada misión diaria recompensa monedas. Cada misión además tiene 1 posibilidad entre %1$d de soltar una pieza de equipo Divino que aún no tengas. Cada reclamo sin botín mejora las probabilidades; un botín las reinicia a 1 entre 100.</string>
     <string name="label_daily_info_complete">Cada misión diaria recompensa monedas. ¡Ya tienes cada pieza de equipo Enano!</string>
     <string name="label_weekly_info">Cada desafío semanal recompensa monedas según su requisito de nivel. Completa los 5 para un bonus: 100.000 monedas, o una probabilidad de %1$s de una pieza de equipo Divino.</string>
     <string name="label_weekly_info_complete">Cada desafío semanal recompensa monedas según su requisito de nivel. Completa los 5 para un bonus: 100.000 monedas. ¡Ya tienes cada pieza de equipo Divino!</string>
     <string name="label_daily_reward_pity">2.000 monedas (1/%1$d: equipo Enano)</string>
-    <string name="label_daily_reward_pity_divine">2,000 coins (1/%1$d: Divine gear)</string> <!-- untranslated -->
+    <string name="label_daily_reward_pity_divine">2.000 monedas (1/%1$d: Equipo Divino)</string>
     <string name="label_daily_reward_complete">2.000 monedas</string>
     <string name="msg_daily_claimed_coins">¡Misión diaria completa! +2.000 monedas.</string>
     <string name="msg_daily_claimed_dwarven">¡Misión diaria completa! ¡Encontraste %1$s!</string>
@@ -428,7 +422,7 @@
     <string name="settings_font_small">Pequeño</string>
     <string name="settings_font_normal">Normal</string>
     <string name="settings_font_large">Grande</string>
-    <string name="settings_font_very_large">Very Large</string> <!-- untranslated -->
+    <string name="settings_font_very_large">Muy Grande</string>
     <string name="settings_font_huge">Enorme</string>
     <string name="settings_import_theme">Importar temas</string>
     <string name="settings_import_theme_desc">Importa temas personalizados desde un archivo</string>
@@ -606,7 +600,7 @@
     <string name="combat_spell_locked">Requiere nivel %1$d de Magia</string>
     <string name="combat_spell_level_met">Nivel de Magia %1$d</string>
     <string name="combat_no_potion">Sin poción</string>
-    <string name="label_potion">Potion</string> <!-- untranslated -->
+    <string name="label_potion">Poción</string>
     <string name="combat_req_level">Nivel de combate requerido</string>
     <string name="combat_duration">Duracion</string>
     <!-- Translator note: %1$d = minutes -->
@@ -695,7 +689,7 @@
     <!-- Translator note: %1$s = formatted multiplier (e.g. "1.15") -->
     <string name="skills_tool_bonus">bonus de herramienta ×%1$s</string>
     <string name="skills_pet_bonus">+%1$d%% de XP (mascota)</string>
-    <string name="skills_blessing_bonus">+%1$d%% XP (blessing)</string> <!-- untranslated -->
+    <string name="skills_blessing_bonus">+%1$d%% de XP (bendición)</string>
     <!-- Translator note: %1$d = fishing level -->
     <string name="skills_fishing_desc">Nivel %1$d  •  Capturas acordes al nivel</string>
     <!-- Translator note: %1$d = prayer level -->
@@ -754,7 +748,7 @@
     <string name="quest_legend_guild_daily">Diaria del gremio</string>
     <string name="quest_legend_guild">Misión del gremio</string>
     <string name="quest_legend_quest">Misión</string>
-    <string name="quest_legend_slayer_target">Slayer Task</string> <!-- untranslated -->
+    <string name="quest_legend_slayer_target">Tarea de Slayer</string>
     <string name="quest_legend_gold_dot">Hay una misión con tiempo disponible.</string>
     <string name="quest_legend_notes">Los iconos atenuados aún no se pueden completar (falta nivel o materiales). Un pequeño número elevado indica que varias misiones de ese tipo piden lo mismo.</string>
     <!-- Translator note: %1$s = quantity in inventory -->
@@ -853,33 +847,7 @@
     <string name="qty_max">Máx.</string>
 
     <!-- ===== Inn / Worker ===== -->
-    <string-array name="worker_names">
-        <item>Aldric</item>
-        <item>Brenna</item>
-        <item>Calder</item>
-        <item>Dwyn</item>
-        <item>Elara</item>
-        <item>Finn</item>
-        <item>Gwenna</item>
-        <item>Hadwin</item>
-        <item>Isla</item>
-        <item>Jorvik</item>
-        <item>Kira</item>
-        <item>Leofwin</item>
-        <item>Maren</item>
-        <item>Nessa</item>
-        <item>Oswin</item>
-        <item>Petra</item>
-        <item>Quill</item>
-        <item>Rowena</item>
-        <item>Sven</item>
-        <item>Tilda</item>
-        <item>Urick</item>
-        <item>Veda</item>
-        <item>Wren</item>
-        <item>Xander</item>
-        <item>Yara</item>
-    </string-array> <!-- untranslated -->
+    <string-array name="worker_names">Aldric | Brenna | Calder | Dwyn | Elara | Finn | Gwenna | Hadwin | Isla | Jorvik | Kira | Leofwin | Maren | Nessa | Oswin | Petra | Quill | Rowena | Sven | Tilda | Urick | Veda | Wren | Xander | Yara</string-array>
     <string name="inn_title">Posada</string>
     <string name="inn_desc">Contrata un trabajador para que entrene habilidades por ti, o compra comida del menú diario. Los trabajadores no cuentan para tus misiones.</string>
     <string name="inn_worker_already_hired">Ya hay un trabajador contratado.</string>
@@ -973,15 +941,15 @@
     <string name="achievement_pet_all_desc">Consigue todas las mascotas</string>
 
     <!-- ===== Quest display names (override toTitleCase fallback) ===== -->
-    <string name="quest_kbd_slayer_1_name">King Black Dragon Slayer I</string>
-    <string name="quest_kbd_slayer_2_name">King Black Dragon Slayer II</string>
-    <string name="quest_kbd_slayer_3_name">King Black Dragon Slayer III</string>
+    <string name="quest_kbd_slayer_1_name">Cazador del Rey Dragón Negro I</string>
+    <string name="quest_kbd_slayer_2_name">Cazador del Rey Dragón Negro II</string>
+    <string name="quest_kbd_slayer_3_name">Cazador del Rey Dragón Negro III</string>
     <string name="inn_daily_resets">Se actualiza a diario a las %1$s</string>
-    <string name="inn_food_heal">+%1$d HP</string> <!-- untranslated -->
+    <string name="inn_food_heal">+%1$d HP</string>
     <string name="inn_food_purchased">Comida comprada.</string>
     <string name="inn_buy_qty">Cuandidad</string>
     <string name="inn_buy_total">Total: %1$s</string>
-    <string name="inn_card_desc">Hire workers and stock food</string> <!-- untranslated -->
+    <string name="inn_card_desc">Contrata trabajadores y abastece de comida</string>
     <string name="worker_no_active_session">El trabajador está libre: sin sesiones en cola</string>
     <string name="worker_add_sessions">Añadir Sesiones</string>
     <string name="inn_worker_tier">trabajador %1$s</string>
@@ -1012,7 +980,7 @@
     <string name="guild_combat_archers">a distancia</string>
     <string name="guild_combat_mages">mágico</string>
     <string name="guild_rep_label">%1$d / %2$d rep</string>
-    <string name="guild_quest_complete">Quest complete: %1$s!</string> <!-- untranslated -->
+    <string name="guild_quest_complete">¡Misión completada: %1$s!</string>
     <string name="guild_daily_complete">¡Recompensa diaria reclamada!</string>
     <string name="guild_name_mining">Gremio de Mineros</string>
     <string name="guild_name_fishing">Gremio de Pescadores</string>
@@ -1056,7 +1024,7 @@
 
     <!-- Church -->
     <string name="church_title">Iglesia</string>
-    <string name="church_desc">Blessings for XP, defense, and coins</string> <!-- untranslated -->
+    <string name="church_desc">Bendiciones de XP, Defensa y Monedas</string>
     <string name="church_no_active_blessing">Sin bendición activa: visita la Iglesia para rezar.</string>
     <string name="church_active_label">Bendición Activa</string>
     <string name="church_expires_in">Vence en %1$s</string>
@@ -1069,7 +1037,7 @@
     <string name="church_activate">Activar</string>
     <string name="church_blessing_bonus">+%1$s de bendición</string>
     <!-- Golden Goose pet coin share, split from the blessing line (issue #1941). Pending Weblate translation. -->
-    <string name="pet_coin_bonus">+%1$s from pet</string> <!-- untranslated -->
+    <string name="pet_coin_bonus">+%1$s de mascota</string>
     <string name="church_blessing_suffix">de bendición</string>
     <string name="church_effect_xp">×%1$.2f de XP por %2$d horas</string>
     <string name="church_effect_def">+%1$d de Defensa por %2$d horas</string>
@@ -1079,8 +1047,8 @@
     <string name="church_bones_available">Tienes %1$d huesos (de todos los tipos), equivalentes a %2$d para las bendiciones (los huesos más grandes valen más)</string>
     <string name="church_not_enough_bones">Huesos insuficientes (necesitas %1$d)</string>
     <string name="church_already_active">Ya hay una bendición activa</string>
-    <string name="church_blessing_activated">Blessing activated!</string> <!-- untranslated -->
-    <string name="church_blessing_extended">Blessing extended!</string> <!-- untranslated -->
+    <string name="church_blessing_activated">¡Bendición activada!</string>
+    <string name="church_blessing_extended">¡Bendición extendida!</string>
     <string name="church_confirm_deactivate_title">¿Desactivar bendición?</string>
     <string name="church_confirm_deactivate_body">¿Estás seguro de que quieres desactivar tu bendición activa? No recuperarás tus huesos.</string>
 
