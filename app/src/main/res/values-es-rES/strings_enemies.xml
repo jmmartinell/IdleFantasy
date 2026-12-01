@@ -194,7 +194,7 @@
     <!-- Frostfall and Bloomtide -->
     <string name="enemy_frost_sprite_name">Sílfide de Escarcha</string>
     <string name="enemy_snow_wolf_name">Lobo de Nieve</string>
-    <string name="enemy_ice_troll_name">Trol de Hielo</string>
+    <string name="enemy_ice_troll_name">Troll de Hielo</string>
     <string name="enemy_rime_revenant_name">Espectro de Escarcha</string>
     <string name="enemy_glacier_yeti_name">Yeti Glacial</string>
     <string name="enemy_rime_giant_name">Gigante de Escarcha</string>
