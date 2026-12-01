@@ -327,7 +327,7 @@
     <string name="settings_recent_activity">Registro de actividad reciente</string>
     <string name="settings_recent_activity_desc">Mostrar el botón de Actividad Reciente en el encabezado de la pantalla de inicio</string>
     <string name="settings_journal_button">Botón de Diario</string>
-    <string name="settings_journal_button_desc">Show a Journal button in the home screen\'s top bar for jotting down notes</string> <!-- untranslated -->
+    <string name="settings_journal_button_desc">Muestra un botón de diario en la barra superior de la pantalla de inicio para tomar notas</string>
     <string name="settings_seasonal_events">Eventos de Temporada</string>
     <string name="settings_seasonal_events_desc">Muestra el banner del Evento de Temporada activo en la pantalla de inicio</string>
     <string name="settings_collapsible_town_grid">Cuadrícula de Ciudad Colapsable</string>
@@ -521,7 +521,7 @@
     <string name="guild_not_unlocked">Aún no desbloqueado</string>
     <string name="guild_dailies_done_today">Diarias completadas hoy</string>
     <string name="guild_dailies_remaining_today">%1$d restantes hoy</string>
-    <string name="guild_do_dailies_hint">Do dailies to advance to the next rank</string> <!-- untranslated -->
+    <string name="guild_do_dailies_hint">Completa solicitudes diarias para avanzar al siguiente rango</string>
     <string name="guild_quest_gate_blocked">Completa misiones para avanzar de rango.</string>
     <string name="guild_quest_required">Se requiere una misión para avanzar</string>
     <string name="guild_progress_dailies_and_quest">Completa %1$d/%2$d solicitudes diarias y misiones para avanzar</string>
@@ -628,18 +628,7 @@
     <string name="profile_no_pets">No hay mascotas disponibles</string>
     <string name="profile_pet_collected">Obtenidas</string>
     <string name="profile_pet_not_found">Aún no encontrado</string>
-    <string-array name="profile_pet_happy_messages">
-        <item>%1$s is happy!</item>
-        <item>%1$s wags its tail!</item>
-        <item>%1$s nuzzles you affectionately.</item>
-        <item>%1$s lets out a happy chirp!</item>
-        <item>%1$s does a little happy dance!</item>
-        <item>%1$s gives you a huge smile.</item>
-        <item>%1$s wants more pets!</item>
-        <item>%1$s is overjoyed!</item>
-        <item>%1$s loves the attention!</item>
-        <item>%1$s promises to keep working hard for you.</item>
-    </string-array> <!-- untranslated -->
+    <string-array name="profile_pet_happy_messages"><item>¡%1$s está feliz!</item><item>¡%1$s mueve la cola!</item><item>%1$s te frota cariñosamente.</item><item>¡%1$s emite un gorjeo alegre!</item><item>¡%1$s hace un pequeño baile feliz!</item><item>%1$s te da una enorme sonrisa.</item><item>¡%1$s quiere más mimos!</item><item>¡%1$s está eufórico!</item><item>¡%1$s adora la atención!</item><item>%1$s promete seguir trabajando duro para ti.</item></string-array>
     <string name="profile_equip_best">Equipa el mejor equipo</string>
     <string name="profile_equip_best_tools">Equipa las mejores herramientas</string>
     <string name="profile_weapons">Armas</string>
@@ -860,9 +849,9 @@
     <string name="worker_journeyman">Oficial</string>
     <string name="worker_master">Maestro</string>
     <string name="inn_long_laborer_desc">Un trabajo por contratación, despedido al recoger. 8h de recolección, eficiencia 0,5x, cantidad de fabricación ilimitada. Es lento, pero hace de todo.</string>
-    <string name="inn_apprentice_desc">One job per hire, dismissed after collecting. 8h gathering, 1x efficiency. Crafting, prayer, and runecrafting capped at 480 items per session.</string> <!-- untranslated -->
-    <string name="inn_journeyman_desc">One job per hire, dismissed after collecting. 6h gathering, 1.5x efficiency. Crafting, prayer, and runecrafting capped at 540 items per session.</string> <!-- untranslated -->
-    <string name="inn_master_desc">One job per hire, dismissed after collecting. 4h gathering, 2.5x efficiency. Crafting, prayer, and runecrafting capped at 600 items per session.</string> <!-- untranslated -->
+    <string name="inn_apprentice_desc">Un trabajo por contratación, despedido al recoger. 8h de recolección, eficiencia 1x. Artesanía, plegarias y creación de runas limitadas a 480 objetos por sesión.</string>
+    <string name="inn_journeyman_desc">Un trabajo por contratación, despedido al recoger. 6h de recolección, eficiencia 1,5x. Artesanía, plegarias y creación de runas limitadas a 540 objetos por sesión.</string>
+    <string name="inn_master_desc">Un trabajo por contratación, despedido al recoger. 4h de recolección, eficiencia 2,5x. Artesanía, plegarias y creación de runas limitadas a 600 objetos por sesión.</string>
     <string name="inn_gathering_note">Recolección: horas de sesión x multiplicador de eficiencia aplicado al botín y la XP</string>
     <string name="inn_crafting_note">Artesanía, plegarias y creación de runas: cantidad limitada por nivel; el Peón no tiene límite</string>
     <string name="worker_skills_title">Trabajador: %1$s</string>
@@ -919,7 +908,7 @@
     <string name="achievement_combat_50_desc">Alcanza el nivel de combate 50</string>
     <string name="achievement_combat_75_name">Élite</string>
     <string name="achievement_combat_75_desc">Alcanza el nivel de combate 75</string>
-    <string name="achievement_combat_99_name">Hero</string> <!-- untranslated -->
+    <string name="achievement_combat_99_name">Héroe</string>
     <string name="achievement_combat_99_desc">Alcanza el nivel de combate 99</string>
     <string name="achievement_combat_113_name">Máximo Combate</string>
     <string name="achievement_combat_113_desc">Alcanza el nivel máximo de combate de 113</string>
@@ -957,7 +946,7 @@
 
     <!-- Guild Hall -->
     <string name="guild_hall_title">Sede del Gremio</string>
-    <string name="guild_hall_desc">Join guilds and complete daily requests to rank up</string> <!-- untranslated -->
+    <string name="guild_hall_desc">Únete a gremios y completa solicitudes diarias para subir de rango</string>
     <string name="guild_hall_intro">Los gremios te recompensan por actividades que ya haces. Completa misiones y solicitudes diarias para ganar materiales de otras habilidades, monedas y XP, para que los especialistas puedan acceder a recursos de habilidades que no entrenan.</string>
     <string name="guild_level_label">Nivel %1$d</string>
     <string name="guild_level_max">Nivel 10 (Máx.)</string>
@@ -965,7 +954,7 @@
     <string name="guild_tab_dailies">Solicitudes diarias</string>
     <string name="guild_daily_resets_in">Se reinicia todos los días a las %1$s</string>
     <string name="guild_locked_hint">Requiere nivel de gremio %1$d</string>
-    <string name="guild_no_dailies">Complete guild quests to unlock daily requests.</string> <!-- untranslated -->
+    <string name="guild_no_dailies">Completa misiones de gremio para desbloquear solicitudes diarias.</string>
     <string name="guild_dailies_all_done">Todas las solicitudes diarias de hoy están completas. ¡Vuelve mañana!</string>
     <string name="guild_contribute_inventory">Contribuir desde el inventario (%1$d disponibles)</string>
     <string name="guild_go_to_skill">Ir a la habilidad</string>
@@ -1359,7 +1348,7 @@
     <string name="slayer_add_dungeon_to_queue">Añadir Mazmorra a la Cola</string>
     <string name="slayer_add_all_dungeons_to_queue">Añadir Todas las Mazmorras a la Cola</string>
     <string name="slayer_queue_added">Añadido a la cola: %1$s.</string>
-    <string name="slayer_queue_full">Queue is full.</string> <!-- untranslated -->
+    <string name="slayer_queue_full">La cola está llena.</string>
     <string name="slayer_queue_added_many">Añadidas %1$d mazmorras a la cola.</string>
     <string name="slayer_queue_added_partial">Añadidas %1$d de %2$d mazmorras a la cola.</string>
     <string name="slayer_foretell_title">Predecir Tareas Futuras</string>
@@ -1559,17 +1548,9 @@
     <string name="town_fairgrounds_t2_bonus" formatted="false">Desbloquea Mayor o Menor, +10% de probabilidad de entradas pasivas</string>
     <string name="town_fairgrounds_t3_bonus" formatted="false">Enfriamientos reducidos a 5 minutos, +15% de probabilidad de entradas pasivas</string>
     <string name="town_building_garden_name">Jardín</string>
-    <plurals name="town_garden_bonus">
-        <item quantity="zero">No extra farm plots yet</item>
-        <item quantity="one">+%1$d extra farm plot</item>
-        <item quantity="other">+%1$d extra farm plots</item>
-    </plurals> <!-- untranslated -->
+    <plurals name="town_garden_bonus"><item quantity="zero">Todavía no hay parcelas de cultivo extra</item><item quantity="one">+%1$d parcela de cultivo extra</item><item quantity="other">+%1$d parcelas de cultivo extra</item></plurals>
     <string name="town_building_queue_master_name">Maestro de Colas</string>
-    <plurals name="town_queue_master_bonus">
-        <item quantity="zero">No extra queue slots yet</item>
-        <item quantity="one">+%1$d extra queue slot</item>
-        <item quantity="other">+%1$d extra queue slots</item>
-    </plurals> <!-- untranslated -->
+    <plurals name="town_queue_master_bonus"><item quantity="zero">Todavía no hay espacios de cola extra</item><item quantity="one">+%1$d espacio de cola extra</item><item quantity="other">+%1$d espacios de cola extra</item></plurals>
     <string name="town_building_cape_rack_name">Perchero de Capas</string>
     <string name="town_cape_rack_no_bonus">Mejora para aplicar de forma pasiva los bonus de rendimiento y XP de capas de habilidad y gremio que tengas</string>
     <string name="town_cape_rack_t1_bonus">Bonus pasivos de capas Nivel 1 (Recolección) activos</string>
@@ -1963,44 +1944,44 @@
     <string name="pet_herb_wisp_stage2_name">Wisp en Flor</string>
     <string name="pet_herb_wisp_stage3_name">Espíritu Verdeante</string>
     <string name="pet_rune_sprite_stage2_name">Tejedor de Runas</string>
-    <string name="pet_rune_sprite_stage3_name">Rune Sage</string> <!-- untranslated -->
-    <string name="pet_gem_golem_stage2_name">Crystal Golem</string> <!-- untranslated -->
-    <string name="pet_gem_golem_stage3_name">Diamond Colossus</string> <!-- untranslated -->
-    <string name="pet_feather_drake_stage2_name">Quill Drake</string> <!-- untranslated -->
-    <string name="pet_feather_drake_stage3_name">Gale Drake</string> <!-- untranslated -->
-    <string name="pet_forge_imp_stage2_name">Forge Fiend</string> <!-- untranslated -->
-    <string name="pet_forge_imp_stage3_name">Forge Lord</string> <!-- untranslated -->
-    <string name="pet_coin_drake_stage2_name">Gilded Drake</string> <!-- untranslated -->
-    <string name="pet_coin_drake_stage3_name">Treasure Wyrm</string> <!-- untranslated -->
-    <string name="pet_timber_sprite_stage2_name">Timber Warden</string> <!-- untranslated -->
-    <string name="pet_timber_sprite_stage3_name">Timber Titan</string> <!-- untranslated -->
-    <string name="pet_juggling_imp_stage2_name">Jester Imp</string> <!-- untranslated -->
-    <string name="pet_juggling_imp_stage3_name">Ringmaster Imp</string> <!-- untranslated -->
-    <string name="pet_tower_pet_stage2_name">Granite Sentinel</string> <!-- untranslated -->
-    <string name="pet_tower_pet_stage3_name">Tower Colossus</string> <!-- untranslated -->
-    <string name="pet_solstice_sprite_stage2_name">Solstice Flare</string> <!-- untranslated -->
-    <string name="pet_solstice_sprite_stage3_name">Solstice Sun</string> <!-- untranslated -->
-    <string name="pet_lantern_wisp_stage2_name">Lantern Wraith</string> <!-- untranslated -->
-    <string name="pet_lantern_wisp_stage3_name">Hollow Lantern</string> <!-- untranslated -->
-    <string name="pet_grave_sprout_stage2_name">Grave Bloom</string> <!-- untranslated -->
-    <string name="pet_grave_sprout_stage3_name">Grave Warden</string> <!-- untranslated -->
-    <string name="pet_golden_goose_stage2_name">Gilded Goose</string> <!-- untranslated -->
-    <string name="pet_golden_goose_stage3_name">Goose of Fortune</string> <!-- untranslated -->
-    <string name="pet_tidal_sprite_stage2_name">Tidal Surge</string> <!-- untranslated -->
-    <string name="pet_tidal_sprite_stage3_name">Tidal Tempest</string> <!-- untranslated -->
-    <string name="pet_grove_fawn_stage2_name">Grove Stag</string> <!-- untranslated -->
-    <string name="pet_grove_fawn_stage3_name">Grove Monarch</string> <!-- untranslated -->
-    <string name="pet_magma_salamander_stage2_name">Magma Wyrm</string> <!-- untranslated -->
-    <string name="pet_magma_salamander_stage3_name">Magma Behemoth</string> <!-- untranslated -->
-    <string name="pet_abyss_wisp_stage2_name">Abyss Phantom</string> <!-- untranslated -->
-    <string name="pet_abyss_wisp_stage3_name">Abyss Sovereign</string> <!-- untranslated -->
-    <string name="pet_ancient_turtle_stage2_name">Elder Tortoise</string> <!-- untranslated -->
-    <string name="pet_ancient_turtle_stage3_name">World Turtle</string> <!-- untranslated -->
-    <string name="pet_cinder_hawk_stage2_name">Cinder Roc</string> <!-- untranslated -->
-    <string name="pet_cinder_hawk_stage3_name">Cinder Phoenix</string> <!-- untranslated -->
-    <string name="pet_deepwater_serpent_stage2_name">Deepwater Leviathan</string> <!-- untranslated -->
-    <string name="pet_deepwater_serpent_stage3_name">Deepwater Titan</string> <!-- untranslated -->
-    <string name="pet_elder_familiar_stage2_name">Elder Spirit</string> <!-- untranslated -->
+    <string name="pet_rune_sprite_stage3_name">Sabio de Runas</string>
+    <string name="pet_gem_golem_stage2_name">Gólem de Cristal</string>
+    <string name="pet_gem_golem_stage3_name">Coloso de Diamante</string>
+    <string name="pet_feather_drake_stage2_name">Draco Emplumado</string>
+    <string name="pet_feather_drake_stage3_name">Draco del Vendaval</string>
+    <string name="pet_forge_imp_stage2_name">Diablillo de la Forja</string>
+    <string name="pet_forge_imp_stage3_name">Señor de la Forja</string>
+    <string name="pet_coin_drake_stage2_name">Draco Dorado</string>
+    <string name="pet_coin_drake_stage3_name">Guiverno del Tesoro</string>
+    <string name="pet_timber_sprite_stage2_name">Guardián de la Madera</string>
+    <string name="pet_timber_sprite_stage3_name">Titán de la Madera</string>
+    <string name="pet_juggling_imp_stage2_name">Imp Bufón</string>
+    <string name="pet_juggling_imp_stage3_name">Imp Maestro de Pista</string>
+    <string name="pet_tower_pet_stage2_name">Centinela de Granito</string>
+    <string name="pet_tower_pet_stage3_name">Coloso de la Torre</string>
+    <string name="pet_solstice_sprite_stage2_name">Fulgor del Solsticio</string>
+    <string name="pet_solstice_sprite_stage3_name">Sol del Solsticio</string>
+    <string name="pet_lantern_wisp_stage2_name">Espectro del Farol</string>
+    <string name="pet_lantern_wisp_stage3_name">Farol Hueco</string>
+    <string name="pet_grave_sprout_stage2_name">Flor de Tumba</string>
+    <string name="pet_grave_sprout_stage3_name">Guardián de la Tumba</string>
+    <string name="pet_golden_goose_stage2_name">Ganso Áureo</string>
+    <string name="pet_golden_goose_stage3_name">Ganso de la Fortuna</string>
+    <string name="pet_tidal_sprite_stage2_name">Oleada de Marea</string>
+    <string name="pet_tidal_sprite_stage3_name">Tempestad de Marea</string>
+    <string name="pet_grove_fawn_stage2_name">Ciervo de la Arboleda</string>
+    <string name="pet_grove_fawn_stage3_name">Monarca de la Arboleda</string>
+    <string name="pet_magma_salamander_stage2_name">Guiverno de Magma</string>
+    <string name="pet_magma_salamander_stage3_name">Behemot de Magma</string>
+    <string name="pet_abyss_wisp_stage2_name">Fantasma del Abismo</string>
+    <string name="pet_abyss_wisp_stage3_name">Soberano del Abismo</string>
+    <string name="pet_ancient_turtle_stage2_name">Tortuga Elder</string>
+    <string name="pet_ancient_turtle_stage3_name">Tortuga del Mundo</string>
+    <string name="pet_cinder_hawk_stage2_name">Roc de Ceniza</string>
+    <string name="pet_cinder_hawk_stage3_name">Fénix de Ceniza</string>
+    <string name="pet_deepwater_serpent_stage2_name">Leviatán de las Profundidades</string>
+    <string name="pet_deepwater_serpent_stage3_name">Titán de las Profundidades</string>
+    <string name="pet_elder_familiar_stage2_name">Espíritu Elder</string>
     <string name="pet_elder_familiar_stage3_name">Elder Ascendant</string> <!-- untranslated -->
     <string name="pet_sunbird_chick_stage2_name">Sunbird</string> <!-- untranslated -->
     <string name="pet_sunbird_chick_stage3_name">Sunbird Monarch</string> <!-- untranslated -->
