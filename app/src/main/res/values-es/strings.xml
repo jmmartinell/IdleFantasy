@@ -1357,11 +1357,11 @@
     <string name="slayer_found_in">Se encuentra en: %1$s</string>
     <string name="slayer_requires">Requiere: %1$s</string>
     <string name="slayer_add_dungeon_to_queue">Añadir Mazmorra a la Cola</string>
-    <string name="slayer_add_all_dungeons_to_queue">Add All Dungeons to Queue</string> <!-- untranslated -->
+    <string name="slayer_add_all_dungeons_to_queue">Añadir Todas las Mazmorras a la Cola</string>
     <string name="slayer_queue_added">Añadido a la cola: %1$s.</string>
     <string name="slayer_queue_full">La cola está llena.</string>
-    <string name="slayer_queue_added_many">Added %1$d dungeons to queue.</string> <!-- untranslated -->
-    <string name="slayer_queue_added_partial">Added %1$d of %2$d dungeons to queue.</string> <!-- untranslated -->
+    <string name="slayer_queue_added_many">Añadidas %1$d mazmorras a la cola.</string>
+    <string name="slayer_queue_added_partial">Añadidas %1$d de %2$d mazmorras a la cola.</string>
     <string name="slayer_foretell_title">Predecir Tareas Futuras</string>
     <string name="slayer_foretell_desc">Asigna por adelantado próximas tareas de Slayer pagando huesos. Se asignan solas cuando completes la tarea actual.</string>
     <string name="slayer_foretell_queue_empty">Sin tareas en cola.</string>
@@ -1409,7 +1409,7 @@
     <string name="shop_cat_food">Comida</string>
     <string name="shop_cat_materials">Materiales</string>
     <string name="shop_cat_misc">Varios</string>
-    <string name="shop_cat_capes">Capes</string> <!-- untranslated -->
+    <string name="shop_cat_capes">Capas</string>
 
     <string name="crafting_per_craft">×%1$d por fabricación</string>
 
@@ -1428,14 +1428,14 @@
     <string name="trade_route_merchants_quarter_desc">Comercia mercancías raras en el prestigioso barrio de los mercaderes.</string>
     <string name="trade_route_northern_ports_desc">Lleva carga preciosa a las ciudades portuarias del norte. Alto riesgo, alta recompensa.</string>
     <string name="crafting_cat_bar">Lingote</string>
-    <string name="crafting_cat_brew">Brew</string> <!-- untranslated -->
+    <string name="crafting_cat_brew">Brebaje</string>
     <string name="crafting_cat_component">Componente</string>
     <string name="crafting_cat_tool">Herramienta</string>
     <string name="crafting_cat_weapon">Arma</string>
     <string name="crafting_cat_armour">Armadura</string>
     <string name="crafting_cat_equipment">Equipamiento</string>
     <string name="crafting_cat_food">Comida</string>
-    <string name="crafting_cat_pet_treat">Pet Treat</string> <!-- untranslated -->
+    <string name="crafting_cat_pet_treat">Golosina de Mascota</string>
     <string name="crafting_cat_ammunition">Munición</string>
     <string name="crafting_cat_jewellery">Joyería</string>
     <string name="crafting_cat_potion">Poción</string>
@@ -1443,10 +1443,10 @@
     <string name="crafting_cat_bow">Arco</string>
     <string name="crafting_cat_plank">Tablón</string>
     <string name="crafting_cat_staff">Bastón</string>
-    <string name="crafting_cat_super_potion">Super Potion</string> <!-- untranslated -->
-    <string name="crafting_cat_ranged_armour">Ranged Armour</string> <!-- untranslated -->
-    <string name="crafting_cat_magic_armour">Magic Armour</string> <!-- untranslated -->
-    <string name="crafting_cat_material">Material</string> <!-- untranslated -->
+    <string name="crafting_cat_super_potion">Super Poción</string>
+    <string name="crafting_cat_ranged_armour">Armadura a distancia</string>
+    <string name="crafting_cat_magic_armour">Armadura mágica</string>
+    <string name="crafting_cat_material">Material</string>
 
     <!-- Crafting tier filter chips -->
     <string name="crafting_tier_adamantite">Adamantio</string>
@@ -1466,20 +1466,20 @@
     <string name="crafting_tier_stone">Piedra</string>
     <string name="crafting_tier_willow">Sauce</string>
     <string name="crafting_tier_yew">Tejo</string>
-    <string name="crafting_tier_leather">Leather</string> <!-- untranslated -->
-    <string name="crafting_tier_hardleather">Hard Leather</string> <!-- untranslated -->
-    <string name="crafting_tier_trollhide">Troll Hide</string> <!-- untranslated -->
-    <string name="crafting_tier_hellhound">Hellhound Hide</string> <!-- untranslated -->
-    <string name="crafting_tier_dragonhide">Dragonhide</string> <!-- untranslated -->
-    <string name="crafting_tier_serpentskin">Serpentskin</string> <!-- untranslated -->
-    <string name="crafting_tier_wyvernhide">Wyvernhide</string> <!-- untranslated -->
-    <string name="crafting_tier_wool">Wool</string> <!-- untranslated -->
-    <string name="crafting_tier_apprentice">Apprentice</string> <!-- untranslated -->
-    <string name="crafting_tier_silk">Silk</string> <!-- untranslated -->
-    <string name="crafting_tier_mystic">Mystic</string> <!-- untranslated -->
-    <string name="crafting_tier_warlock">Warlock</string> <!-- untranslated -->
-    <string name="crafting_tier_arcane">Arcane</string> <!-- untranslated -->
-    <string name="crafting_tier_celestial">Celestial</string> <!-- untranslated -->
+    <string name="crafting_tier_leather">Cuero</string>
+    <string name="crafting_tier_hardleather">Cuero endurecido</string>
+    <string name="crafting_tier_trollhide">Piel de troll</string>
+    <string name="crafting_tier_hellhound">Piel de sabueso infernal</string>
+    <string name="crafting_tier_dragonhide">Piel de dragón</string>
+    <string name="crafting_tier_serpentskin">Piel de serpiente</string>
+    <string name="crafting_tier_wyvernhide">Piel de guiverno</string>
+    <string name="crafting_tier_wool">Lana</string>
+    <string name="crafting_tier_apprentice">Aprendiz</string>
+    <string name="crafting_tier_silk">Seda</string>
+    <string name="crafting_tier_mystic">Místico</string>
+    <string name="crafting_tier_warlock">Brujo</string>
+    <string name="crafting_tier_arcane">Arcano</string>
+    <string name="crafting_tier_celestial">Celestial</string>
 
     <!-- Bone Altar -->
     <string name="bone_altar_title">Altar de Huesos</string>
@@ -1580,8 +1580,8 @@
     <string name="town_artisans_workshop_active_bonus">%1$d%% de probabilidad de conservar materiales secundarios de fabricación</string>
     <string name="town_building_chronos_spire_name">Chapitel de Chronos</string>
     <string name="town_building_dock_name">Muelle</string>
-    <string name="town_dock_no_bonus">Upgrade to sail to new locations</string> <!-- untranslated -->
-    <string name="town_dock_t1_bonus">Unlocks sailing to the Elder Isle</string> <!-- untranslated -->
+    <string name="town_dock_no_bonus">Mejora para zarpar a nuevos lugares</string>
+    <string name="town_dock_t1_bonus">Desbloquea navegar a la Isla Elder</string>
     <string name="elder_isle_title">Isla Elder</string>
     <string name="elder_isle_sail_title">Zarpar a la Isla Elder</string>
     <string name="elder_isle_zone_beach">Playa y Acantilados</string>
@@ -1748,21 +1748,21 @@
     <string name="achievement_tower_all_milestones_name">Leyenda de la Torre</string>
     <string name="achievement_tower_all_milestones_desc">Reclama los 25 hitos de la torre</string>
     <!-- Pet Arena (2.1.0) -->
-    <string name="pet_arena_title">Pet Arena</string> <!-- untranslated -->
-    <string name="pet_arena_badges">Badges: %1$d / %2$d</string> <!-- untranslated -->
-    <string name="pet_arena_tab_battle">Battle</string> <!-- untranslated -->
-    <string name="pet_arena_tab_pets">Pets</string> <!-- untranslated -->
-    <string name="pet_arena_locked_title">No pets yet</string> <!-- untranslated -->
-    <string name="pet_arena_locked_desc">The arena opens once you own a pet. Pets drop while you train skills, fight raid bosses and more.</string> <!-- untranslated -->
-    <string name="pet_arena_starter_title">Choose your starter</string> <!-- untranslated -->
-    <string name="pet_arena_starter_desc">Pick one of your pets to start your arena career. More of your pets can join the team afterwards.</string> <!-- untranslated -->
-    <string name="pet_arena_choose">Choose</string> <!-- untranslated -->
-    <string name="pet_arena_types_hint">Melee beats Ranged, Ranged beats Magic, Magic beats Melee.</string> <!-- untranslated -->
-    <string name="pet_arena_zones">Wild zones</string> <!-- untranslated -->
-    <string name="pet_arena_trainers">Trainers</string> <!-- untranslated -->
-    <string name="pet_arena_zone_levels">Levels %1$d to %2$d</string> <!-- untranslated -->
-    <string name="pet_arena_zone_badges_needed">Badges needed: %1$d</string> <!-- untranslated -->
-    <string name="pet_arena_battle">Battle</string> <!-- untranslated -->
+    <string name="pet_arena_title">Arena de Mascotas</string>
+    <string name="pet_arena_badges">Insignias: %1$d / %2$d</string>
+    <string name="pet_arena_tab_battle">Combate</string>
+    <string name="pet_arena_tab_pets">Mascotas</string>
+    <string name="pet_arena_locked_title">Aún no tienes mascotas</string>
+    <string name="pet_arena_locked_desc">La arena se abre cuando consigues una mascota. Las mascotas aparecen mientras entrenas habilidades, luchas contra jefes de incursión y más.</string>
+    <string name="pet_arena_starter_title">Elige tu mascota inicial</string>
+    <string name="pet_arena_starter_desc">Elige una de tus mascotas para empezar tu carrera en la arena. Después podrás unir más mascotas al equipo.</string>
+    <string name="pet_arena_choose">Elegir</string>
+    <string name="pet_arena_types_hint">El cuerpo a cuerpo vence a la distancia, la distancia vence a la magia y la magia vence al cuerpo a cuerpo.</string>
+    <string name="pet_arena_zones">Zonas salvajes</string>
+    <string name="pet_arena_trainers">Entrenadores</string>
+    <string name="pet_arena_zone_levels">Niveles %1$d a %2$d</string>
+    <string name="pet_arena_zone_badges_needed">Insignias necesarias: %1$d</string>
+    <string name="pet_arena_battle">Combatir</string>
     <string name="pet_arena_challenge">Challenge</string> <!-- untranslated -->
     <string name="pet_arena_trainer_info">Level %1$d, %2$d pets</string> <!-- untranslated -->
     <string name="pet_arena_trainer_locked">Beat the previous trainer first</string> <!-- untranslated -->
