@@ -1449,9 +1449,9 @@
     <string name="item_pumpkin_treat_name">Golosina de calabaza</string>
     <string name="item_pumpkin_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 25% de su HP y dejarla en estado Bien Alimentado (+5% de ataque y defensa) para su próximo combate.</string>
     <string name="item_strawberry_treat_name">Golosina de fresa</string>
-    <string name="item_strawberry_treat_desc" formatted="false">A cooked pet treat. Feed it to a pet at the Pet Arena to heal 35% of its HP and make it Well Fed (+7% attack and defense) for its next battle.</string> <!-- untranslated -->
-    <string name="item_dragon_fruit_treat_name">Dragon Fruit Treat</string> <!-- untranslated -->
-    <string name="item_dragon_fruit_treat_desc" formatted="false">A cooked pet treat. Feed it to a pet at the Pet Arena to heal 45% of its HP and make it Well Fed (+10% attack and defense) for its next battle.</string> <!-- untranslated -->
-    <string name="item_starfruit_treat_name">Starfruit Treat</string> <!-- untranslated -->
-    <string name="item_starfruit_treat_desc" formatted="false">A cooked pet treat. Feed it to a pet at the Pet Arena to heal 60% of its HP and make it Well Fed (+15% attack and defense) for its next battle.</string> <!-- untranslated -->
+    <string name="item_strawberry_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 35% de su HP y dejarla en estado Bien Alimentado (+7% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_dragon_fruit_treat_name">Golosina de fruta del dragón</string>
+    <string name="item_dragon_fruit_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 45% de su HP y dejarla en estado Bien Alimentado (+10% de ataque y defensa) para su próximo combate.</string>
+    <string name="item_starfruit_treat_name">Golosina de carambola</string>
+    <string name="item_starfruit_treat_desc" formatted="false">Una golosina cocinada para mascotas. Dásela a una mascota en la Arena de Mascotas para curarle un 60% de su HP y dejarla en estado Bien Alimentado (+15% de ataque y defensa) para su próximo combate.</string>
 </resources>
