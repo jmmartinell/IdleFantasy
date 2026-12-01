@@ -2102,17 +2102,17 @@
     <string name="achievement_hidden_speedrun_any_name" formatted="false">Speedrun Any%</string>
     <string name="achievement_hidden_speedrun_any_desc">Muere en el primer minuto de un combate</string>
     <string name="achievement_hidden_buyers_remorse_name">Remordimiento del Comprador</string>
-    <string name="achievement_hidden_buyers_remorse_desc">Sell a Dwarven or Divine piece to the shop</string> <!-- untranslated -->
-    <string name="achievement_hidden_indecisive_name">Indecisive</string> <!-- untranslated -->
-    <string name="achievement_hidden_indecisive_desc">Respec your prestige nodes 25 times</string> <!-- untranslated -->
-    <string name="achievement_hidden_junk_dealer_name">Junk Dealer</string> <!-- untranslated -->
-    <string name="achievement_hidden_junk_dealer_desc">Bulk-sell 1,000,000 items</string> <!-- untranslated -->
-    <string name="achievement_hidden_festival_goer_name">Festival Goer</string> <!-- untranslated -->
-    <string name="achievement_hidden_festival_goer_desc">Earn a banner from every seasonal event</string> <!-- untranslated -->
-    <string name="achievement_hidden_devoted_name">Devoted</string> <!-- untranslated -->
-    <string name="achievement_hidden_devoted_desc">Claim every daily quest for 90 days in a row</string> <!-- untranslated -->
-    <string name="achievement_hidden_elder_obsession_name">Elder Obsession</string> <!-- untranslated -->
-    <string name="achievement_hidden_elder_obsession_desc">Own every Elder Isle pet</string> <!-- untranslated -->
+    <string name="achievement_hidden_buyers_remorse_desc">Vende una pieza de equipo enano o divino a la tienda</string>
+    <string name="achievement_hidden_indecisive_name">Indeciso</string>
+    <string name="achievement_hidden_indecisive_desc">Reinicia tus mejoras de prestigio 25 veces</string>
+    <string name="achievement_hidden_junk_dealer_name">Chatarrero</string>
+    <string name="achievement_hidden_junk_dealer_desc">Vende 1.000.000 de objetos en masa</string>
+    <string name="achievement_hidden_festival_goer_name">Asiduo a los Festivales</string>
+    <string name="achievement_hidden_festival_goer_desc">Gana un estandarte de cada evento de temporada</string>
+    <string name="achievement_hidden_devoted_name">Devoto</string>
+    <string name="achievement_hidden_devoted_desc">Reclama todas las misiones diarias durante 90 días seguidos</string>
+    <string name="achievement_hidden_elder_obsession_name">Obsesión por Elder</string>
+    <string name="achievement_hidden_elder_obsession_desc">Consigue todas las mascotas de la Isla Elder</string>
 
     <!-- ===== Carnival ===== -->
     <string name="carnival_title">Carnaval</string>
@@ -2302,7 +2302,7 @@
     <string name="quest_complete_with_rewards">¡Misión completada: %1$s! Obtenido: %2$s</string>
     <string name="quest_daily_complete_coins">¡Misión diaria completada! +%1$s monedas</string>
     <string name="quest_daily_complete_dwarven">¡Misión diaria completada! ¡Has encontrado equipo enano!</string>
-    <string name="quest_daily_complete_divine">Daily quest complete! You found divine gear!</string> <!-- untranslated -->
+    <string name="quest_daily_complete_divine">¡Misión diaria completada! ¡Has encontrado equipo divino!</string>
     <string name="quest_weekly_complete">¡Desafío semanal completado! +%1$s monedas</string>
     <string name="quest_weekly_bonus_complete_coins">¡Todos los desafíos semanales completados! +%1$s monedas</string>
     <string name="quest_weekly_bonus_complete_divine">¡Todos los desafíos semanales completados! ¡Has encontrado equipo divino!</string>
@@ -2311,8 +2311,8 @@
     <string name="mercantile_route_start_failed">No se pudo iniciar la ruta: %1$s</string>
     <string name="mercantile_added_to_queue">Añadido a la cola: Mercantil — %1$s.</string>
     <string name="inventory_requires_to_equip">Requiere %1$s para equipar.</string>
-    <string name="equip_two_handed_removed_shield">%1$s needs both hands, so your shield was unequipped.</string> <!-- untranslated -->
-    <string name="equip_shield_removed_two_handed">A shield can’t be used with a two-handed weapon, so %1$s was unequipped.</string> <!-- untranslated -->
+    <string name="equip_two_handed_removed_shield">%1$s necesita las dos manos, así que tu escudo se desequipó.</string>
+    <string name="equip_shield_removed_two_handed">No se puede usar un escudo con un arma a dos manos, así que %1$s se desequipó.</string>
     <string name="home_found_pet">¡Has encontrado una mascota: %1$s!</string>
     <string name="pet_found_title">¡Nueva mascota!</string>
     <string name="home_congratulations_received">¡Felicidades! Has recibido: %1$s</string>
@@ -2325,7 +2325,7 @@
     <string name="combat_start_anyway">Empezar de todas formas</string>
     <string name="combat_xp_consolation">XP (consolación)</string>
     <string name="bestiary_loot_item_header">Objeto</string>
-    <string name="worker_no_mats">No materials</string> <!-- untranslated -->
+    <string name="worker_no_mats">Sin materiales</string>
     <string name="bonus_section_skills">Bonus de Habilidad</string>
     <string name="bonus_combat_stat_boost">Potencia estadísticas de combate</string>
     <string name="bonus_combined_xp">XP combinado</string>
@@ -2350,10 +2350,7 @@
     <string name="reward_part_coins_plain">%1$s monedas</string>
     <string name="reward_part_combat_xp">+%1$s de XP de combate (repartida entre 7 habilidades)</string>
     <string name="quest_claimed_suffix">Reclamado: %1$s</string>
-    <plurals name="plural_reward_items">
-        <item quantity="one">×%1$d item</item>
-        <item quantity="other">×%1$d items</item>
-    </plurals> <!-- untranslated -->
+    <plurals name="plural_reward_items"><item quantity="one">×%1$d objeto</item><item quantity="other">×%1$d objetos</item></plurals>
     <string name="monument_title">Gran Monumento</string>
     <string name="monument_desc">Una maravilla cívica alzada moneda a moneda. Cada etapa es un regalo para el pueblo.</string>
     <string name="monument_your_coins">Tus monedas: %1$s</string>
@@ -2398,7 +2395,7 @@
     <string name="boss_coin_cap_spent">Los botines de monedas de este jefe están reducidos hasta mañana</string>
     <string name="bestiary_coin_cap_label">Tras %1$d muertes/día</string>
     <string name="session_note_boss_coin_cap">Botín de monedas reducido (límite diario de este jefe)</string>
-    <string name="session_note_boss_defeated_by">Defeated by %1$s ×%2$d</string> <!-- untranslated -->
+    <string name="session_note_boss_defeated_by">Derrotado por %1$s ×%2$d</string>
     <string name="guild_daily_button">Diarias del gremio</string>
     <string name="guild_daily_banner_claimable">¡Diaria del gremio completada! Reclámala en el Guild Hall</string>
     <string name="guild_daily_banner_claimed">Diaria del gremio reclamada hoy</string>
@@ -2427,7 +2424,7 @@
     <string name="merc_tier_cheap">Mercenario</string>
     <string name="merc_tier_seasoned">Veterano</string>
     <string name="merc_tier_elite">Campeón</string>
-    <string name="merc_stats">Atk %1$d  Str %2$d  Def %3$d  HP %4$d</string> <!-- untranslated -->
+    <string name="merc_stats">Atq %1$d  Fue %2$d  Def %3$d  HP %4$d</string>
     <string name="merc_cost_per_day">%1$s monedas</string>
     <string name="merc_bran_the_sellsword_name">Bran el Mercenario</string>
     <string name="merc_wren_the_stray_name">Wren la Vagabunda</string>
@@ -2655,8 +2652,8 @@
     <string name="title_master_farmer_requirement">Alcanza el nivel máximo del Gremio de Granjeros</string>
     <string name="settings_art_credits">Créditos artísticos</string>
     <string name="settings_art_credits_desc">Los artistas detrás del arte del juego.</string>
-    <string name="settings_credit_story_title">Main Story</string> <!-- untranslated -->
-    <string name="settings_credit_story_subtitle">Written by Josh “Bathtub Skeleton” Junnier</string> <!-- untranslated -->
+    <string name="settings_credit_story_title">Historia Principal</string>
+    <string name="settings_credit_story_subtitle">Escrito por Josh “Bathtub Skeleton” Junnier</string>
     <string name="settings_credit_banners_title">Estandartes de temporada</string>
     <string name="settings_credit_banners_subtitle">Arte de Wenrexa</string>
     <string name="settings_credit_skill_icons_title">Iconos de Habilidades</string>
@@ -2742,8 +2739,8 @@
     <string name="pet_deepwater_serpent_desc">Una prima en miniatura de la Serpiente Marina, enroscada en tu muñeca como un brazalete vivo.</string>
     <string name="pet_elder_familiar_name">Familiar Elder</string>
     <string name="pet_elder_familiar_desc">La compañera moribunda del Último Elder, ligada ahora a quien venció a su maestro. Sus ojos aún recuerdan.</string>
-    <string name="pet_aether_hatchling_name">Aether Hatchling</string> <!-- untranslated -->
-    <string name="pet_aether_hatchling_desc" formatted="false">Hatched from the remains of the First Beast. Boosts all skill XP by 5%, and it is the one pet whose boost ironmen keep.</string> <!-- untranslated -->
+    <string name="pet_aether_hatchling_name">Cría Etérea</string>
+    <string name="pet_aether_hatchling_desc" formatted="false">Nacida de los restos de la Primera Bestia. Aumenta un 5% la XP de todas las habilidades, y es la única mascota cuyo impulso conservan los personajes Ironman.</string>
 
     <!-- Save slots / character manager -->
     <string name="settings_characters">Personajes</string>
@@ -2792,7 +2789,7 @@
     <string name="bestiary_stat_required_level">Nivel Requerido</string>
     <string name="bestiary_stat_xp_reward">Recompensa de XP</string>
     <string name="bestiary_stat_duration">Duración</string>
-    <string name="bestiary_stat_duration_min">%1$d min</string> <!-- untranslated -->
+    <string name="bestiary_stat_duration_min">%1$d min</string>
     <string name="bestiary_kill_count">%1$d muertes</string>
     <string name="bestiary_location_other">Otro</string>
     <string name="carnival_stat_atk">ATK +%1$d</string>
@@ -2859,9 +2856,9 @@
     <string name="prestige_effect_xp_pct">+%1$d%% de XP en esta habilidad.</string>
     <string name="prestige_effect_yield_pct">+%1$d%% de objetos de las sesiones de esta habilidad.</string>
     <!-- Translator note: %1$s = yield percent per interval (may be fractional) -->
-    <string name="prestige_effect_flow_rate">Flow-state: +%1$s%% items (not XP) for every 60 minutes of flow time, up to +100%%. Flow time is the session’s length × (1 + the sessions of this skill just before it in Recent Activity).</string> <!-- untranslated -->
+    <string name="prestige_effect_flow_rate">Estado de flujo: +%1$s%% de objetos (no XP) por cada 60 minutos de tiempo de flujo, hasta +100%%. El tiempo de flujo es la duración de la sesión × (1 + las sesiones de esta habilidad justo antes en Actividad Reciente).</string>
     <!-- Translator note: %1$d = minutes removed from the flow interval -->
-    <string name="prestige_effect_flow_interval_reduction">Flow-state bonus steps come %1$d minutes sooner (normally every 60 minutes).</string> <!-- untranslated -->
+    <string name="prestige_effect_flow_interval_reduction">Los tramos del bono de Estado de flujo llegan %1$d minutos antes (normalmente cada 60 minutos).</string>
     <string name="prestige_effect_combat_stat_flat">+%1$d niveles efectivos en combate.</string>
     <!-- Translator note: %1$s = minutes (may be fractional) -->
     <string name="prestige_effect_session_floor_min">Sesiones hasta %1$s minutos más cortas en el nivel 99.</string>
@@ -3005,22 +3002,22 @@
     <string name="repeat_blocked_level">Tu nivel de combate es muy bajo para repetir %1$s.</string>
 
     <!-- Seasonal rotation: Sunspire upgrade, Frostfall, Bloomtide -->
-    <string name="seasonal_event_frostfall_name">Frostfall</string> <!-- untranslated -->
-    <string name="seasonal_event_frostfall_banner">Participated in the Frostfall %1$d</string> <!-- untranslated -->
-    <string name="seasonal_minigame_snowball_toss_name">Snowball Toss</string> <!-- untranslated -->
-    <string name="seasonal_event_bloomtide_name">Bloomtide</string> <!-- untranslated -->
-    <string name="seasonal_event_bloomtide_banner">Participated in the Bloomtide %1$d</string> <!-- untranslated -->
-    <string name="seasonal_minigame_garden_chimes_name">Garden Chimes</string> <!-- untranslated -->
-    <string name="seasonal_reward_sunspire_solstice_25_desc">Coin purse (50,000 coins)</string> <!-- untranslated -->
-    <string name="seasonal_reward_sunspire_solstice_60_desc">Sunstone Ring</string> <!-- untranslated -->
-    <string name="seasonal_reward_sunspire_solstice_100_desc">Free 48h XP Boost</string> <!-- untranslated -->
-    <string name="seasonal_reward_sunspire_solstice_150_desc">Sunforged Sabre</string> <!-- untranslated -->
-    <string name="seasonal_reward_sunspire_solstice_200_desc">Coin purse (250,000 coins)</string> <!-- untranslated -->
-    <string name="seasonal_reward_sunspire_solstice_250_desc">Sunbird Chick pet</string> <!-- untranslated -->
-    <string name="seasonal_market_sunweave_cape_name">Sunweave Cape</string> <!-- untranslated -->
-    <string name="seasonal_market_bonfire_restoke_name">Restoke the Bonfire (skip minigame cooldown)</string> <!-- untranslated -->
-    <string name="seasonal_reward_frostfall_25_desc">Coin purse (50,000 coins)</string> <!-- untranslated -->
-    <string name="seasonal_reward_frostfall_60_desc">Frostbound Ring</string> <!-- untranslated -->
+    <string name="seasonal_event_frostfall_name">Caída de Escarcha</string>
+    <string name="seasonal_event_frostfall_banner">Participaste en la Caída de Escarcha %1$d</string>
+    <string name="seasonal_minigame_snowball_toss_name">Lanzamiento de bolas de nieve</string>
+    <string name="seasonal_event_bloomtide_name">Marea Florida</string>
+    <string name="seasonal_event_bloomtide_banner">Participaste en la Marea Florida %1$d</string>
+    <string name="seasonal_minigame_garden_chimes_name">Campanillas del Jardín</string>
+    <string name="seasonal_reward_sunspire_solstice_25_desc">Bolsa de monedas (50.000 monedas)</string>
+    <string name="seasonal_reward_sunspire_solstice_60_desc">Anillo de Piedra Solar</string>
+    <string name="seasonal_reward_sunspire_solstice_100_desc">Potenciador de XP gratis de 48h</string>
+    <string name="seasonal_reward_sunspire_solstice_150_desc">Sable Forjado al Sol</string>
+    <string name="seasonal_reward_sunspire_solstice_200_desc">Bolsa de monedas (250.000 monedas)</string>
+    <string name="seasonal_reward_sunspire_solstice_250_desc">Mascota Pájaro Solar</string>
+    <string name="seasonal_market_sunweave_cape_name">Capa de Tejido Solar</string>
+    <string name="seasonal_market_bonfire_restoke_name">Avivar la Hoguera (omitir el enfriamiento del minijuego)</string>
+    <string name="seasonal_reward_frostfall_25_desc">Bolsa de monedas (50.000 monedas)</string>
+    <string name="seasonal_reward_frostfall_60_desc">Anillo de Escarcha</string>
     <string name="seasonal_reward_frostfall_100_desc">Free 48h XP Boost</string> <!-- untranslated -->
     <string name="seasonal_reward_frostfall_150_desc">Glacial Longbow</string> <!-- untranslated -->
     <string name="seasonal_reward_frostfall_200_desc">Coin purse (250,000 coins)</string> <!-- untranslated -->
