@@ -595,7 +595,7 @@
     <string name="combat_best_arrow">Mejor flecha</string>
     <string name="combat_arrow_auto">Auto (mejor disponible)</string>
     <string name="combat_label_arrow">Flecha</string>
-    <string name="combat_arrow_ranged_str">+%1$d de Fuerza a Distancia</string>
+    <string name="combat_arrow_ranged_str">+%1$d de Fuerza a distancia</string>
     <string name="combat_select_loadout">Seleccionar equipamiento</string>
     <string name="combat_enemies">Enemigos</string>
     <string name="combat_no_spells">No tienes hechizos disponibles con tu nivel de magia.</string>
@@ -1389,7 +1389,7 @@
     <string name="slayer_found_in">Se encuentra en: %1$s</string>
     <string name="slayer_requires">Requiere: %1$s</string>
     <string name="slayer_add_dungeon_to_queue">Añadir Mazmorra a la Cola</string>
-    <string name="slayer_add_all_dungeons_to_queue">Añadir Todas las Mazmorras a la Cola</string>
+    <string name="slayer_add_all_dungeons_to_queue">Añadir todas las mazmorras a la cola</string>
     <string name="slayer_queue_added">Añadido a la cola: %1$s.</string>
     <string name="slayer_queue_full">La cola está llena.</string>
     <string name="slayer_queue_added_many">Añadidas %1$d mazmorras a la cola.</string>
@@ -1838,7 +1838,7 @@
     <string name="achievement_arena_ultimate_desc">Derrota a Aetherion en el Desafío Definitivo</string>
     <string name="title_first_beast_slayer_name">Asesino de la Primera Bestia</string>
     <string name="title_first_beast_slayer_requirement">Derrota a Aetherion en el Desafío Definitivo de la Arena de Mascotas</string>
-    <string name="pet_arena_rest_note">Las heridas se mantienen entre sesiones. Las mascotas recuperan todo su HP descansando 2 horas, o dales una golosina cocinada para mascotas para curarlas ahora y dejarlas en estado Bien Alimentado (ataque y defensa extra) para su próximo combate.</string>
+    <string name="pet_arena_rest_note">Las heridas se mantienen entre sesiones. Las mascotas recuperan todo su HP descansando 2 horas, o dales una golosina cocinada para mascotas y cúralas al momento, dejándolas en estado Bien Alimentado (ataque y defensa extra) para su próximo combate.</string>
     <string name="pet_arena_resting">Descanso completo en %1$s</string>
     <string name="pet_arena_knocked_out">Fuera de combate: descansará en %1$s, o dale una golosina</string>
     <string name="pet_arena_well_fed">Bien Alimentado: +%1$d%% de ataque y defensa en el próximo combate</string>
@@ -1927,7 +1927,7 @@
     <string name="pet_arena_treat_line">%1$s (%2$d en propiedad): cura %3$d%%, Bien Alimentado +%4$d%%</string>
     <string name="pet_arena_feed_one">Alimentar 1</string>
     <string name="pet_arena_fed">Alimentaste a %3$s con %1$d %2$s</string>
-    <string name="pet_arena_type_melee">Cuerpo a Cuerpo</string>
+    <string name="pet_arena_type_melee">Cuerpo a cuerpo</string>
     <string name="pet_arena_type_ranged">A distancia</string>
     <string name="pet_arena_type_magic">Magia</string>
     <string name="pet_arena_rarity_common">Común</string>
@@ -2036,7 +2036,7 @@
     <string name="pet_elder_familiar_stage3_name">Elder Ascendente</string>
     <string name="pet_sunbird_chick_stage2_name">Ave Solar</string>
     <string name="pet_sunbird_chick_stage3_name">Monarca Solar</string>
-    <string name="pet_frost_wyrmling_stage2_name">Guiverno de Escarcha</string>
+    <string name="pet_frost_wyrmling_stage2_name">Guiverno Glacial</string>
     <string name="pet_frost_wyrmling_stage3_name">Dragón de Escarcha</string>
     <string name="pet_snowhare_stage2_name">Liebre de Escarcha</string>
     <string name="pet_snowhare_stage3_name">Liebre de Ventisca</string>
@@ -2544,9 +2544,9 @@
     <string name="seasonal_minigame_bonfire_rhythm_name">Ritmo de la Hoguera</string>
     <string name="seasonal_reward_sunspire_solstice_300_desc">Estandarte del Solsticio del Chapitel</string>
     <string name="seasonal_bounty_sunspire_firewood_name">Trae leña para la hoguera</string>
-    <string name="seasonal_bounty_sunspire_firewood_hint">Tala troncos de roble — Tala de Madera</string>
+    <string name="seasonal_bounty_sunspire_firewood_hint">Tala troncos de roble — Tala de madera</string>
     <string name="seasonal_bounty_sunspire_kindling_name">Recoge yesca para la hoguera</string>
-    <string name="seasonal_bounty_sunspire_kindling_hint">Tala troncos de sauce — Tala de Madera</string>
+    <string name="seasonal_bounty_sunspire_kindling_hint">Tala troncos de sauce — Tala de madera</string>
     <string name="seasonal_bounty_sunspire_sunore_name">Extrae oro para dorar la torre solar</string>
     <string name="seasonal_bounty_sunspire_sunore_hint">Extrae mineral de oro — Minería</string>
     <string name="seasonal_bounty_sunspire_draughts_name">Prepara Pociones de Fuerza</string>
@@ -2596,7 +2596,7 @@
     <string name="seasonal_bounty_gloom_corn_name">Recoge la cosecha de maíz</string>
     <string name="seasonal_bounty_gloom_corn_hint">Cultiva maíz — Agricultura</string>
     <string name="seasonal_bounty_gloom_maples_name">Tala madera de arce para las piras</string>
-    <string name="seasonal_bounty_gloom_maples_hint">Tala troncos de arce — Tala de Madera</string>
+    <string name="seasonal_bounty_gloom_maples_hint">Tala troncos de arce — Tala de madera</string>
     <string name="seasonal_bounty_gloom_swordfish_name">Pesca pez espada para el festín</string>
     <string name="seasonal_bounty_gloom_swordfish_hint">Pesca pez espada crudo — Pesca</string>
     <string name="seasonal_bounty_gloom_mithril_name">Extrae mithril para proteger las puertas</string>
@@ -3085,9 +3085,9 @@
     <string name="seasonal_bounty_sunspire_tithe_tuna_name">Diezmo: dona atún cocido</string>
     <string name="seasonal_bounty_sunspire_tithe_tuna_hint">Se dona directo desde tu inventario</string>
     <string name="seasonal_bounty_frost_willow_name">Recoge leña de sauce para los hogares</string>
-    <string name="seasonal_bounty_frost_willow_hint">Tala troncos de sauce — Tala de Madera</string>
+    <string name="seasonal_bounty_frost_willow_hint">Tala troncos de sauce — Tala de madera</string>
     <string name="seasonal_bounty_frost_yew_name">Tala tejo para mantener encendidos los fuegos del hogar</string>
-    <string name="seasonal_bounty_frost_yew_hint">Tala troncos de tejo — Tala de Madera</string>
+    <string name="seasonal_bounty_frost_yew_hint">Tala troncos de tejo — Tala de madera</string>
     <string name="seasonal_bounty_frost_coal_name">Extrae carbón para mantener calientes las forjas</string>
     <string name="seasonal_bounty_frost_coal_hint">Extrae carbón — Minería</string>
     <string name="seasonal_bounty_frost_iron_name">Extrae hierro para los patines del trineo</string>
@@ -3106,7 +3106,7 @@
     <string name="seasonal_bounty_frost_ranging_hint">Herboristería</string>
     <string name="seasonal_bounty_frost_water_runes_name">Crea Runas de Agua para atar el hielo</string>
     <string name="seasonal_bounty_frost_water_runes_hint">Creación de Runas</string>
-    <string name="seasonal_bounty_frost_sapphires_name">Crea anillos de zafiro para los celadores de la escarcha</string>
+    <string name="seasonal_bounty_frost_sapphires_name">Fabrica anillos de zafiro para los celadores de la escarcha</string>
     <string name="seasonal_bounty_frost_sapphires_hint">Artesanía</string>
     <string name="seasonal_bounty_frost_stew_name">Cocina salmón para la larga noche</string>
     <string name="seasonal_bounty_frost_stew_hint">Cocina</string>
@@ -3131,9 +3131,9 @@
     <string name="seasonal_bounty_bloom_strawberries_name">Cultiva fresas para la feria de Marea Florida</string>
     <string name="seasonal_bounty_bloom_strawberries_hint">Cultiva fresas — Agricultura</string>
     <string name="seasonal_bounty_bloom_oaks_name">Tala madera de roble para el árbol de mayo</string>
-    <string name="seasonal_bounty_bloom_oaks_hint">Tala troncos de roble — Tala de Madera</string>
+    <string name="seasonal_bounty_bloom_oaks_hint">Tala troncos de roble — Tala de madera</string>
     <string name="seasonal_bounty_bloom_maples_name">Tala madera de arce para los puestos del festival</string>
-    <string name="seasonal_bounty_bloom_maples_hint">Tala troncos de arce — Tala de Madera</string>
+    <string name="seasonal_bounty_bloom_maples_hint">Tala troncos de arce — Tala de madera</string>
     <string name="seasonal_bounty_bloom_salmon_name">Pesca salmón río arriba</string>
     <string name="seasonal_bounty_bloom_salmon_hint">Pesca salmón crudo — Pesca</string>
     <string name="seasonal_bounty_bloom_lobsters_name">Captura langostas para el festín de primavera</string>
@@ -3142,7 +3142,7 @@
     <string name="seasonal_bounty_bloom_silver_hint">Extrae mineral de plata — Minería</string>
     <string name="seasonal_bounty_bloom_magic_brews_name">Prepara Pociones de Magia para los guardianes de la arboleda</string>
     <string name="seasonal_bounty_bloom_magic_brews_hint">Herboristería</string>
-    <string name="seasonal_bounty_bloom_emerald_rings_name">Crea anillos de esmeralda para la corte de Marea Florida</string>
+    <string name="seasonal_bounty_bloom_emerald_rings_name">Fabrica anillos de esmeralda para la corte de Marea Florida</string>
     <string name="seasonal_bounty_bloom_emerald_rings_hint">Artesanía</string>
     <string name="seasonal_bounty_bloom_shortbows_name">Fabrica Arcos Cortos de Sauce para los celadores de la pradera</string>
     <string name="seasonal_bounty_bloom_shortbows_hint">Arquería</string>
@@ -3181,8 +3181,8 @@
     <string name="item_petalweave_cape_name">Capa de Tejido de Pétalos</string>
     <string name="pet_sunbird_chick_name">Cría de Ave Solar</string>
     <string name="pet_sunbird_chick_desc">Una cría esponjosa que eclosionó entre las brasas de la hoguera del solsticio. Le encanta un buen fuego.</string>
-    <string name="pet_frost_wyrmling_name">Cría de Guiverno de Escarcha</string>
-    <string name="pet_frost_wyrmling_desc">Una cría del Guiverno de Escarcha que te siguió a casa y cubre de escarcha todo lo que toca su aliento.</string>
+    <string name="pet_frost_wyrmling_name">Cría de Guiverno Glacial</string>
+    <string name="pet_frost_wyrmling_desc">Una cría del Guiverno Glacial que te siguió a casa y cubre de escarcha todo lo que toca su aliento.</string>
     <string name="pet_snowhare_name">Liebre de Nieve</string>
     <string name="pet_snowhare_desc">Una liebre blanca como la nieve que olfatea los mejores agujeros de pesca en el hielo.</string>
     <string name="pet_petal_sprite_name">Sílfide de Pétalos</string>
